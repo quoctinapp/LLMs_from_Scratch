@@ -1,0 +1,11 @@
+torch>=2.1
+numpy>=1.24
+tokenizers>=0.15
+datasets>=2.16
+huggingface_hub>=0.20
+pyarrow>=14.0
+fsspec>=2023.10
+
+# Chỉ cần khi chạy notebook
+matplotlib>=3.7
+gdown>=5.0

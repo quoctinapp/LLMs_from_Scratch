@@ -1,0 +1,33 @@
+# Trọng số và checkpoint
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+checkpoint*/
+checkpoints/
+ckpt*/
+
+# Dữ liệu và đầu ra khi train
+out_*/
+data_v*/
+tmp_v*/
+seen_hashes.npy
+*_metrics.jsonl
+sft_log.txt
+.session_start
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Notebook
+.ipynb_checkpoints/
+
+# Hệ điều hành / editor
+.DS_Store
+.vscode/
+.idea/
